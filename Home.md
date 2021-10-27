@@ -6,6 +6,7 @@
 * 참가자: 421명
 * 수료자 (80% 이상 참여 하신분들): 152명
 * [시즌1 완료 기념 영상](https://www.youtube.com/watch?v=tKlXsutItL0)
+* [라이브 스터디 모든 영상](https://youtube.com/playlist?list=PLfI752FpVCS96fSsQe2E3HzYTgdmbz6LU)은 제 유튜브 채널 멤버 전용 영상으로 제공하고 있습니다. 
 
 ## 시즌2, 자바 라이브러리 스터디
 * 2021 - 2022 예정.
